@@ -1,1 +1,290 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit for Academic Literacy - Newsletter</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: white;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            display: flex;
+            max-width: 1200px;
+            margin: 0 auto;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+            min-height: 100vh;
+        }
+        
+        /* Left column for navigation */
+        .sidebar {
+            width: 250px;
+            background: #1a5276; /* Dark blue */
+            color: white;
+            padding: 20px;
+        }
+        
+        .sidebar h2 {
+            color: #ff8c00; /* Orange */
+            margin-bottom: 20px;
+            text-align: center;
+            border-bottom: 2px solid #ff8c00;
+            padding-bottom: 10px;
+        }
+        
+        .nav-links {
+            list-style: none;
+        }
+        
+        .nav-links li {
+            margin-bottom: 15px;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            display: block;
+            padding: 10px;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-links a:hover {
+            background: #ff8c00; /* Orange */
+            transform: translateX(5px);
+        }
+        
+        /* Main content area */
+        .main-content {
+            flex: 1;
+            padding: 30px;
+            background: white;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #1a5276;
+        }
+        
+        header h1 {
+            color: #1a5276;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        header p {
+            color: #666;
+            font-size: 1.1rem;
+        }
+        
+        .news-section {
+            margin-bottom: 40px;
+        }
+        
+        .section-title {
+            color: #1a5276;
+            border-left: 5px solid #ff8c00;
+            padding-left: 15px;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+        }
+        
+        .news-card {
+            background: #f9f9f9;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .news-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .news-card h3 {
+            color: #1a5276;
+            margin-bottom: 10px;
+            font-size: 1.4rem;
+        }
+        
+        .news-card .date {
+            color: #ff8c00;
+            font-weight: bold;
+            margin-bottom: 10px;
+            display: block;
+        }
+        
+        .news-card p {
+            margin-bottom: 15px;
+        }
+        
+        .read-more {
+            display: inline-block;
+            background: #1a5276;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s ease;
+        }
+        
+        .read-more:hover {
+            background: #ff8c00;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #1a5276;
+            color: white;
+            margin-top: 40px;
+            border-radius: 8px;
+        }
+        
+        footer p {
+            margin-bottom: 10px;
+        }
+        
+        .contact-info {
+            color: #ff8c00;
+            font-weight: bold;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+            
+            .sidebar {
+                width: 100%;
+                text-align: center;
+            }
+            
+            .nav-links {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            .nav-links li {
+                margin: 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Left Navigation Column -->
+        <div class="sidebar">
+            <h2>Quick Links</h2>
+            <ul class="nav-links">
+                <li><a href="#hod">HOD Report</a></li>
+                <li><a href="#staff">Staff Reports</a></li>
+                <li><a href="#students">Student News</a></li>
+                <li><a href="#language">Language Unit</a></li>
+                <li><a href="#events">Upcoming Events</a></li>
+                <li><a href="#resources">Learning Resources</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </div>
+        
+        <!-- Main Content Area -->
+        <div class="main-content">
+            <header>
+                <h1>Unit for Academic Literacy</h1>
+                <p>Monthly Newsletter - October 2023</p>
+            </header>
+            
+            <!-- HOD Report Section -->
+            <section id="hod" class="news-section">
+                <h2 class="section-title">HOD Report</h2>
+                
+                <div class="news-card">
+                    <h3>Strategic Developments in Academic Literacy</h3>
+                    <span class="date">October 15, 2023</span>
+                    <p>This month has seen significant progress in our department's initiatives to enhance academic literacy across all faculties. We've successfully launched the new tutoring program and are already seeing positive feedback from students.</p>
+                    <p>Our collaboration with the Library Services has resulted in a new series of workshops focused on research skills and academic writing, which will commence next month.</p>
+                    <a href="#" class="read-more">Read Full Report</a>
+                </div>
+            </section>
+            
+            <!-- Staff Reports Section -->
+            <section id="staff" class="news-section">
+                <h2 class="section-title">Staff Reports</h2>
+                
+                <div class="news-card">
+                    <h3>Dr. Sarah Johnson's Research Publication</h3>
+                    <span class="date">October 18, 2023</span>
+                    <p>Congratulations to Dr. Sarah Johnson on her recent publication in the Journal of Academic Literacy titled "Digital Literacy in Post-Pandemic Education: Challenges and Opportunities".</p>
+                    <a href="#" class="read-more">Read More</a>
+                </div>
+                
+                <div class="news-card">
+                    <h3>New Staff Members</h3>
+                    <span class="date">October 5, 2023</span>
+                    <p>We welcome two new academic staff members to our unit: Mr. Thomas Brown and Dr. Amina Patel. Both bring extensive experience in multilingual academic literacy development.</p>
+                    <a href="#" class="read-more">Read More</a>
+                </div>
+            </section>
+            
+            <!-- Student News Section -->
+            <section id="students" class="news-section">
+                <h2 class="section-title">Student News</h2>
+                
+                <div class="news-card">
+                    <h3>Academic Writing Competition Winners</h3>
+                    <span class="date">October 22, 2023</span>
+                    <p>We are pleased to announce the winners of our annual Academic Writing Competition. First place goes to Melissa Ngwenya from the Faculty of Humanities for her essay on "Decolonizing Academic Spaces".</p>
+                    <a href="#" class="read-more">See All Winners</a>
+                </div>
+                
+                <div class="news-card">
+                    <h3>New Student Tutoring Program</h3>
+                    <span class="date">October 10, 2023</span>
+                    <p>Our peer tutoring program has officially launched with over 50 students signing up in the first week. Tutoring sessions are available Monday to Friday in the Library Annex.</p>
+                    <a href="#" class="read-more">Sign Up Here</a>
+                </div>
+            </section>
+            
+            <!-- Language Unit Section -->
+            <section id="language" class="news-section">
+                <h2 class="section-title">Language Unit</h2>
+                
+                <div class="news-card">
+                    <h3>Multilingual Academic Literacy Workshop Series</h3>
+                    <span class="date">October 25, 2023</span>
+                    <p>Our language unit is launching a new workshop series focused on supporting multilingual students. The workshops will cover academic writing, presentation skills, and discipline-specific vocabulary development.</p>
+                    <a href="#" class="read-more">View Schedule</a>
+                </div>
+                
+                <div class="news-card">
+                    <h3>New Language Resources Available</h3>
+                    <span class="date">October 8, 2023</span>
+                    <p>We've added new resources to our online portal, including discipline-specific academic phrasebanks, grammar guides, and video tutorials on academic presentation skills.</p>
+                    <a href="#" class="read-more">Access Resources</a>
+                </div>
+            </section>
+            
+            <footer>
+                <p>Unit for Academic Literacy Newsletter</p>
+                <p>Visit us: 123 Education Drive, Academic City | <span class="contact-info">Email: literacy@university.ac.za</span> | <span class="contact-info">Phone: (012) 345-6789</span></p>
+                <p>© 2023 University of Academic Excellence. All rights reserved.</p>
+            </footer>
+        </div>
+    </div>
+</body>
+</html>
